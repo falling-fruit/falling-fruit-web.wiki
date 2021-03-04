@@ -17,9 +17,9 @@ You can find the extensions marketplace in the tab on the left.
 
 Now, open up *Settings* (`Cmd+,` on Mac or `Ctrl+,` on Windows). Then search for these:
 
-6. Set **Editor: Default Formatter** to `esbenp.prettier-vscode`.
-7. Enable **Editor: Format On Save** and **Editor: Format On Paste**. This ensures that Prettier runs on file save.
-8. Search for **Editor: Code Actions On Save**. Click on _Edit in settings.json_. Then add:
+7. Set **Editor: Default Formatter** to `esbenp.prettier-vscode`.
+8. Enable **Editor: Format On Save** and **Editor: Format On Paste**. This ensures that Prettier runs on file save.
+9. Search for **Editor: Code Actions On Save**. Click on _Edit in settings.json_. Then add:
 ```
     "editor.codeActionsOnSave": {
         "source.fixAll.eslint": true
