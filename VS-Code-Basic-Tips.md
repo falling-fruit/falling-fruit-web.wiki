@@ -20,6 +20,12 @@ When pairing with devs this semester, I was surprised that a lot of people weren
 
 ![image](https://user-images.githubusercontent.com/4369024/117076692-6ddf0300-acfc-11eb-889d-6a8ff60830ad.png)
 
+## Go to Definition and References
+
+`Right-click`, or `F12` for Definition and `Shift-F12` for References.
+
+![output](https://user-images.githubusercontent.com/4369024/117078549-b350ff80-acff-11eb-8624-fb72030378c5.gif)
+
 ## Quickly finding a VS Code command (command palette)
 
 `Cmd-Shift-P` (same as typing `>` after `Cmd-P`) to show all available commands in VS Code and search, so you don't have to go find them. Note the keyboard shortcuts on the right.
