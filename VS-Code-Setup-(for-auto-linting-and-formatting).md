@@ -25,7 +25,7 @@ Now, open up *Settings* (`Cmd+,` on Mac or `Ctrl+,` on Windows). Then search for
         "source.fixAll.eslint": true
     }
 ```
-This ensures that ESLint runs on file save.
+This ensures that ESLint runs on file save. You won't have to sort imports manually, for example.
 
 ***
 
